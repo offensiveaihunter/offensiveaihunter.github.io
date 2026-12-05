@@ -1,0 +1,1 @@
+{"generated":"2026-12-05T06:49:18Z","family":"aiscan-n","count":1,"hosts":[{"host":"79.143.186.94","ip":"79.143.186.94","families":["aiscan-n","artex"],"confidence":"reported","ports":[],"first_seen":null,"sources":[{"name":"offensive.agency (ONYPHE data)","url":"https://www.offensive.agency/","families":["aiscan-n","artex"]}]}]}

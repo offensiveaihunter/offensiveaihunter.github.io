@@ -1,0 +1,1 @@
+{"generated":"2026-12-05T06:49:18Z","family":"artex-cc","count":1,"hosts":[{"host":"89.117.60.102","ip":"89.117.60.102","families":["artex-cc"],"confidence":"reported","ports":[],"first_seen":null,"sources":[{"name":"offensive.agency (ONYPHE data)","url":"https://www.offensive.agency/","families":["artex-cc"]}]}]}
